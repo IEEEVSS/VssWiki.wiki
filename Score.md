@@ -1,0 +1,25 @@
+This page contains the historical of IEEE VSS scores in descending order (from newer to older).
+
+# Citations
+
+If you refer to the scores in this page, please cite:
+
+**Citation:**
+> Adam Pinto. "IEEE VSS Scoring History", [https://github.com/IEEEVSS/VssWiki/wiki/Score](https://github.com/IEEEVSS/VssWiki/wiki/Scores), 2020.
+
+**Bibtex:**
+```TeX
+@misc{vss2020scores,
+  author =       {Pinto, Adam},
+  title =        {IEEVSS Scoring History},
+  year =         2020,
+  publisher = {GitHub},
+  journal = {GitHub repository},
+  howpublished = {\url{https://github.com/IEEEVSS/VssWiki/wiki/Scores}},
+}
+```
+
+**2019**
+
+***
+
