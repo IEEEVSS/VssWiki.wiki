@@ -1,3 +1,3 @@
-#Rules (2020)
+**Rules (2020)**
 
-#Technical Challenge (2020)
+**Technical Challenge (2020)**
