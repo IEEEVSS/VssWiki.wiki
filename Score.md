@@ -25,5 +25,10 @@ If you refer to the scores in this page, please cite:
 | 1  |    RobotBulls    | 18 | 6 | 6 | 0 | 0 | 52 | 17 | 35 |
 
 
+|   |    Team Name    |  Poster | Speech & Person | Storing Groceries | Help Me Carry | GPSR | Stage 1 | Open Challenge | P&G | Restaurant | EE-GPSR | Stage 2 |   Final   |
+|---|-----------------|:-------:|-----------------|-------------------|---------------|------|---------|:--------------:|-----|------------|---------|---------|-----------|
+| 1 | homer           |   40.0  |      142.5      |         35        |       13      |  30  |  260.50 |       125      |  0  |     125    |    28   |   539   | 1st Place |
+
+
 ***
 
