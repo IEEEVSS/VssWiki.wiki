@@ -2,7 +2,7 @@ This page tries to give a better insight on how things go at a competition.
 
 ## General Rules
 ### Competition Day
-Try to get to the competition on the first day and as early as possible. it is necessary to check the registration of all members to access the competitor area. Make sure that all team members are correctly registered in the "Olympus System" and with their recent photos, which highlight the face. Early arriving means more time to organize your tools and more warm-up time.
+Try to get to the competition on the first day and as early as possible. it is necessary to check the registration of all members to access the competitor area. Make sure that all team members are correctly registered in the "Sistema Olimpo" and with their recent photos, which highlight the face. Early arriving means more time to organize your tools and more warm-up time.
 ### Robots
 The competition can be hectic and stressful. It is strongly recommended to have more than 3 robots and, if not complete, at least spare parts of the robots. Due to the time, many games take place with little time, so the batteries are particularly important to have the maximum capacity for competition in all games. Practice and setup easy solutions to common problems, game position strategies and to be a referee.
 ### Venue
