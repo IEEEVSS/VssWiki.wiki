@@ -45,7 +45,8 @@ If you refer to the scores in this page, please cite:
 | 20 | EquipeNhao   | 0 |      4      |         0        |  0  |  4  |  0 | 40  | -40 |
 | 21 | TauraBots   | -1 |      0      |         0        |  0  |  0  |  0 | 14  | -14 |
 
-*Listed ind alphabetical order
-** Could not participate in second phase
+*Listed in alphabetical order
+
+** Could not participate in the second phase
 ***
 
