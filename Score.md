@@ -20,6 +20,9 @@ If you refer to the scores in this page, please cite:
 ```
 
 **2019**
+| Position  |    Team Name    | Pts | GP | W | D | L | GA | GF | GD |
+| 1  |    RobotBulls    | 18 | 6 | 6 | 0 | 0 | 52 | 17 | 35 |
+
 
 ***
 
