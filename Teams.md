@@ -32,6 +32,10 @@ RoboIME
 
 RobotBulls
 
+Rodetas
+[Facebook](https://www.facebook.com/rodetas)
+[Instragram](https://www.instagram.com/rodetas.ufop)
+
 TauraBots
 
 UaiSoccer
