@@ -11,7 +11,7 @@ If you refer to the scores in this page, please cite:
 ```TeX
 @misc{vss2020scores,
   author =       {Pinto, Adam},
-  title =        {IEEVSS Scoring History},
+  title =        {IEEE VSS Scoring History},
   year =         2020,
   publisher = {GitHub},
   journal = {GitHub repository},
