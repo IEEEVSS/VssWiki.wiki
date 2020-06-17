@@ -19,6 +19,9 @@ Pequi Mecânico
 Pinguim Bots
 
 Poti
+[Facebook](https://www.facebook.com/potiufrn)
+[Instragram](https://www.instagram.com/potiufrn)
+[Site](potiufrn.github.io)
 
 RedDragons
 
