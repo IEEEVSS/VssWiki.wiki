@@ -27,9 +27,16 @@ RedDragons
 
 Rinobot
 
-RoboCin
+RobôCIn
+- [Facebook](https://www.facebook.com/robocin)
+- [Instragram](https://www.instagram.com/robocinufpe)
+- [Site](https://cin.ufpe.br/~robocin)
 
-RoboCin IA
+RobôCIn IA
+- [Facebook](https://www.facebook.com/robocin)
+- [Instragram](https://www.instagram.com/robocinufpe)
+- [Site](https://cin.ufpe.br/~robocin)
+
 
 RoboIME
 
