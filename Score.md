@@ -26,9 +26,9 @@ If you refer to the scores in this page, please cite:
 | 1 | RobotBulls           | 18 |      6      |         6        |       0      |  0  |  52 |       17      |  35 |
 | 2 | Rinobot           | 12 |      6      |         4        |       0      |  2  |  35 |       31      |  4 |
 | 3 | Itandroids           | 15 |      7      |         5        |       0      |  2  |  58 |       28      |  30 |
-| 4 | RoboCinIA           | 27 |      11      |         9        |       0      |  2  |  103 |       26      |  77 |
+| 4 | RobôCIn IA           | 27 |      11      |         9        |       0      |  2  |  103 |       26      |  77 |
 | 5 | Pequi Mecânico          | 21 |      11      |         7        |       0      |  4  |  80 |       52      |  28 |
-| 6 | RoboCin          | 6 |      4      |         2        |  0  |  2  |  31 | 20  |  11 |
+| 6 | RobôCIn          | 6 |      4      |         2        |  0  |  2  |  31 | 20  |  11 |
 | 7 | Ararabots       | 18 |      8      |         6        |  0  |  2  |  61 | 28  |  33 |
 | 8 | Warthog Robotics | 6 |      4      |         2        |  0  |  2  |  23 | 20  |  3 |
 | 9* | Poti          | 3 |      3      |         1        |  0  |  2  |  8 | 24  | -16 |
@@ -45,7 +45,7 @@ If you refer to the scores in this page, please cite:
 | 20 | EquipeNhao   | 0 |      4      |         0        |  0  |  4  |  0 | 40  | -40 |
 | 21 | TauraBots   | -1 |      0      |         0        |  0  |  0  |  0 | 14  | -14 |
 
-RobotBulls, Rinobot, Itandroids, RoboCIN, Warthog Robotics and Poti teams started in double elimination (second) phase.
+RobotBulls, Rinobot, Itandroids, RobôCIn, Warthog Robotics and Poti teams started in double elimination (second) phase.
 
 *Listed in alphabetical order
 
