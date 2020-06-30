@@ -10,7 +10,8 @@ For effect of all explanations in this tutorial we will suppose the existence of
 
 The mainly purpose of a Multi-Object is avoid multiple objects with the same ID being tracked by the vision system. This is a commonly problem when the system uses more than one camera or the color segmentation creates more than one object to the same color pattern. So, the real application of this filter is unify objects with same ID.
 
-[[./WikiPages/computerVision/rsc/MultiObjectFilterFlowChart.png]]
+<img src="./rsc/computerVision/MultiObjectFilterFlowChart.png" alt="Noise FlowChart" width="600"/>
+
 
 ## Noise Filter
 
@@ -25,17 +26,17 @@ To implement this filter, it is possible to use a timer, verifying if the object
 
 The Loss Filter aims to avoid deactivate objects which disappear during small amount of time due problems in color segmentation caused by shadows or light modification. This filter presents a persistence to objects that already exists in the system. With him, even if an object disappears, it is possible to continue tracking its position using the Kalman Filter.
 
-<img src="./rsc/LossFilterFlowChart.png" alt="Loss FlowChart" width="600"/>
+<img src="./rsc/computerVision/LossFilterFlowChart.png" alt="Loss FlowChart" width="600"/>
 
 ## Kalman Filter
 
 Kalman filters are used to provide information where the data acquisition through sensors presents difficulties such as noises, instability or access. To solve this, it is possible to use indirect measurements associated with mathematical models to estimate an optimal value. An example of its use is the estimation of the position of objects in a given space, as can be seen in the image below, as we used in this project.
 
-<img src="./rsc/kalman.jpg" alt="Kalman" width="600"/>
+<img src="./rsc/computerVision/kalman.jpg" alt="Kalman" width="600"/>
 
 In this case, the Kalman Filter acts to predict the movement of objects by combining the measured data (received from segmentation) with the calculated location based on physical displacement equations. The filter's output is precisely the combination of these two possibilities, pointing out a more probably location for the object.
 
-<img src="./rsc/KalmanFilterFlowChart.png" alt="Kalman FlowChart" width="600"/>
+<img src="./rsc/computerVision/KalmanFilterFlowChart.png" alt="Kalman FlowChart" width="600"/>
 
 Libraries such as OpenCV and Eigen provides implementation to Kalman Filter, but they are very large to insert into a project only to use a single item. A C++ implementation made by Warthog Robotics and adapted by Maracatronics Team can be found [here](https://github.com/maracatronics/Armorial-Carrero/tree/master/KalmanFilter).
 
