@@ -16,7 +16,7 @@ The mainly purpose of a Multi-Object is avoid multiple objects with the same ID 
 
 The Noise Filter aims to avoid "ghost objects" which can appear due problems in color segmentation. This filter presents a resistance to new objects, maintaining the map with same quantity of objects.
 
-<img src="./rsc/NoiseFilterFlowChart.png" alt="Noise FlowChart" width="600"/>
+<img src="./rsc/computerVision/NoiseFilterFlowChart.png" alt="Noise FlowChart" width="600"/>
 
 To implement this filter, it is possible to use a timer, verifying if the object continue existing after a time window. Other approach uses a counter and every frame where the object appears, one point is added to a confidence counter.
 
